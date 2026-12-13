@@ -18,16 +18,16 @@
 <link rel="canonical" href="https://skypai0326.github.io/course-ccs-foundations/CH1-4.html">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--c-bg:#f5f3ee;--c-surface:#edeae3;--c-card:#ffffff;--c-border:#d8d4cb;--c-border-soft:#e8e4da;--c-text:#2c2b28;--c-muted:#7a766d;--c-faint:#bcb8ae;--c-a1:#7a9ea3;--c-a2:#c9963a;--c-a3:#5a7a5a;--c-a4:#6b7fa3;--c-a5:#b5703a;--radius:4px;--radius-sm:3px;--content-w:780px;}
+:root{--c-bg:#f7fafc;--c-surface:#eef3f9;--c-card:#fcfdfe;--c-border:#dee7ef;--c-border-soft:#e8eef4;--c-text:#344552;--c-muted:#586c80;--c-faint:#5d7083;--c-a1:#3c5a73;--c-a2:#3c5a73;--c-a3:#2a6b5e;--c-a4:#485d70;--c-a5:#3c5a73;--radius:4px;--radius-sm:3px;--content-w:780px;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
 body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-text);line-height:1.8;word-break:break-word;overflow-wrap:break-word;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(245,243,238,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px;}
+.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(247,250,252,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px;}
 .logo{font-family:'Shippori Mincho',serif;font-weight:700;font-size:1.05rem;color:var(--c-text);letter-spacing:.05em;text-decoration:none;}
 .topbar-divider{width:1px;height:18px;background:var(--c-border);}
 .topbar-sub{font-size:.8rem;color:var(--c-muted);}
 .spacer{flex:1;}
-.topbar-tag{font-size:.75rem;color:var(--c-a1);border:1px solid rgba(122,158,163,.3);background:rgba(122,158,163,.07);padding:3px 12px;border-radius:99px;font-weight:500;}
+.topbar-tag{font-size:.75rem;color:var(--c-a1);border:1px solid rgba(60,90,115,.3);background:rgba(60,90,115,.07);padding:3px 12px;border-radius:99px;font-weight:500;}
 .progress-strip{height:2px;background:transparent;position:sticky;top:56px;z-index:49}
 .progress-fill{height:100%;background:var(--c-text);width:0%;transition:width .1s;opacity:.75}
 .lesson-hero{max-width:var(--content-w);margin:0 auto;padding:72px 48px 56px;}
@@ -59,11 +59,11 @@ body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-
 .formula-title{font-size:.7rem;color:var(--c-muted);letter-spacing:1.5px;font-weight:500;margin-bottom:16px;}
 .formula-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;}
 .formula-block{padding:10px 18px;border-radius:4px;font-weight:700;font-size:.85rem;text-align:center;}
-.fb-r{background:rgba(122,158,163,.12);border:1px solid rgba(122,158,163,.3);color:var(--c-a1);}
-.fb-t{background:rgba(201,150,58,.1);border:1px solid rgba(201,150,58,.25);color:var(--c-a2);}
-.fb-s{background:rgba(90,122,90,.08);border:1px solid rgba(90,122,90,.2);color:var(--c-a3);}
-.fb-w{background:rgba(107,127,163,.08);border:1px solid rgba(107,127,163,.2);color:var(--c-a4);}
-.fb-c{background:rgba(181,112,58,.08);border:1px solid rgba(181,112,58,.2);color:var(--c-a5);}
+.fb-r{background:rgba(60,90,115,.12);border:1px solid rgba(60,90,115,.3);color:var(--c-a1);}
+.fb-t{background:rgba(60,90,115,.1);border:1px solid rgba(60,90,115,.25);color:var(--c-a2);}
+.fb-s{background:rgba(60,90,115,.08);border:1px solid rgba(60,90,115,.2);color:var(--c-a3);}
+.fb-w{background:rgba(60,90,115,.08);border:1px solid rgba(60,90,115,.2);color:var(--c-a4);}
+.fb-c{background:rgba(60,90,115,.08);border:1px solid rgba(60,90,115,.2);color:var(--c-a5);}
 .fb-plus{display:flex;align-items:center;color:var(--c-muted);font-size:1.1rem;}
 .formula-desc{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:16px;}
 .fd{background:var(--c-surface);border:1px solid var(--c-border);border-radius:4px;padding:12px 10px;text-align:center;}
@@ -75,11 +75,11 @@ body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-
 .seg-t{color:var(--c-a2);font-weight:700;}
 .seg-s{color:var(--c-a3);font-weight:700;}
 .seg-c{color:var(--c-a5);font-weight:700;}
-.json-block{background:#2c2b28;color:#e8e6e0;border-radius:var(--radius);padding:20px 22px;margin:20px 0;font-family:'Courier New',monospace;font-size:.8rem;line-height:1.7;overflow-x:auto;}
-.json-key{color:#7a9ea3;}
-.json-str{color:#c9963a;}
-.json-num{color:#b5703a;}
-.json-bool{color:#5a7a5a;}
+.json-block{background:#344552;color:#e8eef4;border-radius:var(--radius);padding:20px 22px;margin:20px 0;font-family:'Courier New',monospace;font-size:.8rem;line-height:1.7;overflow-x:auto;}
+.json-key{color:#3c5a73;}
+.json-str{color:#3c5a73;}
+.json-num{color:#3c5a73;}
+.json-bool{color:#3c5a73;}
 .spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0;}
 .spec-card{background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);padding:18px 20px;}
 .spec-lbl{font-size:.68rem;color:var(--c-a1);font-weight:700;letter-spacing:1px;margin-bottom:8px;}
@@ -114,8 +114,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .recall-options{display:flex;flex-direction:column;gap:8px;margin-bottom:0}
 .recall-opt{display:flex;align-items:flex-start;gap:12px;padding:11px 14px;background:var(--c-surface);border:1px solid var(--c-border-soft);border-radius:var(--radius-sm);font-size:.85rem;color:var(--c-text);line-height:1.65;cursor:pointer;text-align:left;width:100%;font-family:inherit;transition:border-color .2s,background .2s}
 .recall-opt:hover{border-color:var(--c-a1);background:var(--c-card)}
-.recall-opt[data-state="ok"]{border-color:var(--c-a3);background:rgba(90,122,90,.06)}
-.recall-opt[data-state="ng"]{border-color:var(--c-a4);background:rgba(181,112,58,.06);opacity:.7}
+.recall-opt[data-state="ok"]{border-color:var(--c-a3);background:rgba(60,90,115,.06)}
+.recall-opt[data-state="ng"]{border-color:var(--c-a4);background:rgba(60,90,115,.06);opacity:.7}
 .recall-opt[disabled]{cursor:default}
 .recall-opt-key{font-family:'Shippori Mincho',serif;font-size:.8rem;color:var(--c-faint);min-width:18px;font-variant-numeric:tabular-nums}
 .recall-opt[data-state="ok"] .recall-opt-key{color:var(--c-a3)}
@@ -134,8 +134,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .check-options{display:flex;flex-direction:column;gap:8px}
 .check-opt{display:flex;align-items:flex-start;gap:12px;padding:11px 14px;background:var(--c-card);border:1px solid var(--c-border-soft);border-radius:var(--radius-sm);font-size:.85rem;color:var(--c-text);line-height:1.65;cursor:pointer;text-align:left;width:100%;font-family:inherit;transition:border-color .2s}
 .check-opt:hover{border-color:var(--c-text)}
-.check-opt[data-state="ok"]{border-color:var(--c-a3);background:rgba(90,122,90,.06)}
-.check-opt[data-state="ng"]{border-color:var(--c-a4);background:rgba(181,112,58,.06);opacity:.7}
+.check-opt[data-state="ok"]{border-color:var(--c-a3);background:rgba(60,90,115,.06)}
+.check-opt[data-state="ng"]{border-color:var(--c-a4);background:rgba(60,90,115,.06);opacity:.7}
 .check-opt[disabled]{cursor:default}
 .check-opt-key{font-family:'Shippori Mincho',serif;font-size:.8rem;color:var(--c-faint);min-width:18px;font-variant-numeric:tabular-nums}
 .check-opt[data-state="ok"] .check-opt-key{color:var(--c-a3)}
@@ -163,15 +163,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 </head>
 <body>
 <style id="_gs">
-#_gate{position:fixed;inset:0;z-index:9999;background:#f5f3ee;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
-#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fff;border:1px solid #d8d4cb;border-radius:6px;text-align:center}
-#_gate-title{font-family:'Noto Serif TC',serif;font-size:1.35rem;font-weight:700;color:#2c2b28;margin-bottom:8px}
-#_gate-sub{font-size:.8rem;color:#8c8880;margin-bottom:28px;line-height:1.7}
-#_gate-input{width:100%;padding:10px 14px;border:1px solid #d8d4cb;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f5f3ee;color:#2c2b28;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
-#_gate-input:focus{border-color:#6b7fa3;background:#fff}
-#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#6b7fa3;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
-#_gate-btn:hover{background:#5c6f91}
-#_gate-err{font-size:.76rem;color:#b5703a;margin-top:10px;min-height:16px}
+#_gate{position:fixed;inset:0;z-index:9999;background:#f7fafc;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
+#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fcfdfe;border:1px solid #dee7ef;border-radius:6px;text-align:center}
+#_gate-title{font-family:'Shippori Mincho',serif;font-size:1.35rem;font-weight:700;color:#344552;margin-bottom:8px}
+#_gate-sub{font-size:.8rem;color:#586c80;margin-bottom:28px;line-height:1.7}
+#_gate-input{width:100%;padding:10px 14px;border:1px solid #dee7ef;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f7fafc;color:#344552;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
+#_gate-input:focus{border-color:#3c5a73;background:#fcfdfe}
+#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#3c5a73;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
+#_gate-btn:hover{background:#2d465b}
+#_gate-err{font-size:.76rem;color:#9a463d;margin-top:10px;min-height:16px}
 </style>
 <div id="_gate">
   <div id="_gate-box">
@@ -259,7 +259,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
     <p class="body-text">以下是一個完整的 RTSWC 公式範例（顏色對應各元素）：</p>
 
     <div class="prompt-demo">
-      「<span class="seg-r">你是一位有十年行銷經驗的數位策略師</span>，<span class="seg-t">幫我為新款咖啡機撰寫三則 Instagram 貼文</span>，<span class="seg-s">你特別擅長用故事型文案引發情感共鳴</span>。<span class="seg seg-c" style="color:#7a9ea3;font-weight:700;">每則貼文請先寫標題，再寫正文（不超過 150 字），最後加上 3 個相關主題標籤。貼文語氣活潑但不要過度口語化。</span>」
+      「<span class="seg-r">你是一位有十年行銷經驗的數位策略師</span>，<span class="seg-t">幫我為新款咖啡機撰寫三則 Instagram 貼文</span>，<span class="seg-s">你特別擅長用故事型文案引發情感共鳴</span>。<span class="seg seg-c" style="color:#3c5a73;font-weight:700;">每則貼文請先寫標題，再寫正文（不超過 150 字），最後加上 3 個相關主題標籤。貼文語氣活潑但不要過度口語化。</span>」
     </div>
 
     <div class="callout info">

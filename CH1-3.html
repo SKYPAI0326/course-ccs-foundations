@@ -18,16 +18,16 @@
 <link rel="canonical" href="https://skypai0326.github.io/course-ccs-foundations/CH1-3.html">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--c-bg:#f5f3ee;--c-surface:#edeae3;--c-card:#ffffff;--c-border:#d8d4cb;--c-border-soft:#e8e4da;--c-text:#2c2b28;--c-muted:#7a766d;--c-faint:#bcb8ae;--c-a1:#b5703a;--c-a2:#c9963a;--c-a3:#5a7a5a;--c-a4:#6b7fa3;--c-a5:#7a9ea3;--radius:4px;--radius-sm:3px;--content-w:780px;}
+:root{--c-bg:#f7fafc;--c-surface:#eef3f9;--c-card:#fcfdfe;--c-border:#dee7ef;--c-border-soft:#e8eef4;--c-text:#344552;--c-muted:#586c80;--c-faint:#5d7083;--c-a1:#3c5a73;--c-a2:#3c5a73;--c-a3:#2a6b5e;--c-a4:#485d70;--c-a5:#3c5a73;--radius:4px;--radius-sm:3px;--content-w:780px;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html{scroll-behavior:smooth;}
 body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-text);line-height:1.8;word-break:break-word;overflow-wrap:break-word;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(245,243,238,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px;}
+.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(247,250,252,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px;}
 .logo{font-family:'Shippori Mincho',serif;font-weight:700;font-size:1.05rem;color:var(--c-text);letter-spacing:.05em;text-decoration:none;}
 .topbar-divider{width:1px;height:18px;background:var(--c-border);}
 .topbar-sub{font-size:.8rem;color:var(--c-muted);}
 .spacer{flex:1;}
-.topbar-tag{font-size:.75rem;color:var(--c-a1);border:1px solid rgba(181,112,58,.3);background:rgba(181,112,58,.07);padding:3px 12px;border-radius:99px;font-weight:500;}
+.topbar-tag{font-size:.75rem;color:var(--c-a1);border:1px solid rgba(60,90,115,.3);background:rgba(60,90,115,.07);padding:3px 12px;border-radius:99px;font-weight:500;}
 .progress-strip{height:2px;background:transparent;position:sticky;top:56px;z-index:49}
 .progress-fill{height:100%;background:var(--c-text);width:0%;transition:width .1s;opacity:.75}
 .lesson-hero{max-width:var(--content-w);margin:0 auto;padding:72px 48px 56px;}
@@ -58,22 +58,22 @@ body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-
 .cot-flow{margin:28px 0;}
 .cot-step{display:flex;gap:16px;margin-bottom:0;position:relative;}
 .cot-step+.cot-step{margin-top:0;}
-.cot-step+.cot-step .cot-line{position:absolute;left:15px;top:-20px;height:20px;width:1px;background:rgba(181,112,58,.3);}
-.cot-dot{width:32px;height:32px;border-radius:50%;background:rgba(181,112,58,.1);border:2px solid var(--c-a1);display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:700;color:var(--c-a1);flex-shrink:0;position:relative;z-index:1;}
-.cot-body{padding-bottom:24px;flex:1;border-left:1px solid rgba(181,112,58,.2);padding-left:20px;margin-left:-16px;}
+.cot-step+.cot-step .cot-line{position:absolute;left:15px;top:-20px;height:20px;width:1px;background:rgba(60,90,115,.3);}
+.cot-dot{width:32px;height:32px;border-radius:50%;background:rgba(60,90,115,.1);border:2px solid var(--c-a1);display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:700;color:var(--c-a1);flex-shrink:0;position:relative;z-index:1;}
+.cot-body{padding-bottom:24px;flex:1;border-left:1px solid rgba(60,90,115,.2);padding-left:20px;margin-left:-16px;}
 .cot-step:last-child .cot-body{border-left:none;}
 .cot-title{font-size:.9rem;font-weight:700;color:var(--c-text);margin-bottom:4px;margin-top:4px;}
 .cot-text{font-size:.8rem;color:var(--c-muted);line-height:1.7;}
-.cot-code{font-family:'Courier New',monospace;font-size:.82em;background:rgba(181,112,58,.07);border:1px solid rgba(181,112,58,.15);border-radius:3px;padding:2px 6px;color:var(--c-a1);}
+.cot-code{font-family:'Courier New',monospace;font-size:.82em;background:rgba(60,90,115,.07);border:1px solid rgba(60,90,115,.15);border-radius:3px;padding:2px 6px;color:var(--c-a1);}
 .chain-flow{display:flex;gap:0;align-items:flex-start;margin:28px 0;padding:24px;background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);overflow-x:auto;}
 .chain-node{background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--radius);padding:14px 16px;min-width:120px;text-align:center;flex:1;}
-.chain-node.hi{background:rgba(181,112,58,.06);border-color:rgba(181,112,58,.3);}
+.chain-node.hi{background:rgba(60,90,115,.06);border-color:rgba(60,90,115,.3);}
 .chain-label{font-size:.68rem;color:var(--c-muted);margin-bottom:4px;}
 .chain-title{font-size:.8rem;font-weight:700;color:var(--c-text);}
-.chain-arrow{display:flex;align-items:center;padding:0 8px;color:rgba(181,112,58,.5);font-size:1rem;flex-shrink:0;}
+.chain-arrow{display:flex;align-items:center;padding:0 8px;color:rgba(60,90,115,.5);font-size:1rem;flex-shrink:0;}
 .technique-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0;}
 .tech-card{background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);padding:22px 20px;}
-.tech-badge{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:1px;padding:3px 10px;border-radius:99px;background:rgba(181,112,58,.1);border:1px solid rgba(181,112,58,.2);color:var(--c-a1);margin-bottom:10px;}
+.tech-badge{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:1px;padding:3px 10px;border-radius:99px;background:rgba(60,90,115,.1);border:1px solid rgba(60,90,115,.2);color:var(--c-a1);margin-bottom:10px;}
 .tech-title{font-size:.9rem;font-weight:700;color:var(--c-text);margin-bottom:8px;}
 .tech-desc{font-size:.78rem;color:var(--c-muted);line-height:1.7;}
 .tech-q{font-size:.73rem;color:var(--c-a1);margin-top:8px;font-weight:500;}
@@ -113,8 +113,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .recall-options{display:flex;flex-direction:column;gap:8px;margin-bottom:0}
 .recall-opt{display:flex;align-items:flex-start;gap:12px;padding:11px 14px;background:var(--c-surface);border:1px solid var(--c-border-soft);border-radius:var(--radius-sm);font-size:.85rem;color:var(--c-text);line-height:1.65;cursor:pointer;text-align:left;width:100%;font-family:inherit;transition:border-color .2s,background .2s}
 .recall-opt:hover{border-color:var(--c-a1);background:var(--c-card)}
-.recall-opt[data-state="ok"]{border-color:var(--c-a3);background:rgba(90,122,90,.06)}
-.recall-opt[data-state="ng"]{border-color:var(--c-a4);background:rgba(181,112,58,.06);opacity:.7}
+.recall-opt[data-state="ok"]{border-color:var(--c-a3);background:rgba(60,90,115,.06)}
+.recall-opt[data-state="ng"]{border-color:var(--c-a4);background:rgba(60,90,115,.06);opacity:.7}
 .recall-opt[disabled]{cursor:default}
 .recall-opt-key{font-family:'Shippori Mincho',serif;font-size:.8rem;color:var(--c-faint);min-width:18px;font-variant-numeric:tabular-nums}
 .recall-opt[data-state="ok"] .recall-opt-key{color:var(--c-a3)}
@@ -133,8 +133,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .check-options{display:flex;flex-direction:column;gap:8px}
 .check-opt{display:flex;align-items:flex-start;gap:12px;padding:11px 14px;background:var(--c-card);border:1px solid var(--c-border-soft);border-radius:var(--radius-sm);font-size:.85rem;color:var(--c-text);line-height:1.65;cursor:pointer;text-align:left;width:100%;font-family:inherit;transition:border-color .2s}
 .check-opt:hover{border-color:var(--c-text)}
-.check-opt[data-state="ok"]{border-color:var(--c-a3);background:rgba(90,122,90,.06)}
-.check-opt[data-state="ng"]{border-color:var(--c-a4);background:rgba(181,112,58,.06);opacity:.7}
+.check-opt[data-state="ok"]{border-color:var(--c-a3);background:rgba(60,90,115,.06)}
+.check-opt[data-state="ng"]{border-color:var(--c-a4);background:rgba(60,90,115,.06);opacity:.7}
 .check-opt[disabled]{cursor:default}
 .check-opt-key{font-family:'Shippori Mincho',serif;font-size:.8rem;color:var(--c-faint);min-width:18px;font-variant-numeric:tabular-nums}
 .check-opt[data-state="ok"] .check-opt-key{color:var(--c-a3)}
@@ -162,15 +162,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 </head>
 <body>
 <style id="_gs">
-#_gate{position:fixed;inset:0;z-index:9999;background:#f5f3ee;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
-#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fff;border:1px solid #d8d4cb;border-radius:6px;text-align:center}
-#_gate-title{font-family:'Noto Serif TC',serif;font-size:1.35rem;font-weight:700;color:#2c2b28;margin-bottom:8px}
-#_gate-sub{font-size:.8rem;color:#8c8880;margin-bottom:28px;line-height:1.7}
-#_gate-input{width:100%;padding:10px 14px;border:1px solid #d8d4cb;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f5f3ee;color:#2c2b28;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
-#_gate-input:focus{border-color:#6b7fa3;background:#fff}
-#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#6b7fa3;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
-#_gate-btn:hover{background:#5c6f91}
-#_gate-err{font-size:.76rem;color:#b5703a;margin-top:10px;min-height:16px}
+#_gate{position:fixed;inset:0;z-index:9999;background:#f7fafc;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
+#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fcfdfe;border:1px solid #dee7ef;border-radius:6px;text-align:center}
+#_gate-title{font-family:'Shippori Mincho',serif;font-size:1.35rem;font-weight:700;color:#344552;margin-bottom:8px}
+#_gate-sub{font-size:.8rem;color:#586c80;margin-bottom:28px;line-height:1.7}
+#_gate-input{width:100%;padding:10px 14px;border:1px solid #dee7ef;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f7fafc;color:#344552;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
+#_gate-input:focus{border-color:#3c5a73;background:#fcfdfe}
+#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#3c5a73;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
+#_gate-btn:hover{background:#2d465b}
+#_gate-err{font-size:.76rem;color:#9a463d;margin-top:10px;min-height:16px}
 </style>
 <div id="_gate">
   <div id="_gate-box">
